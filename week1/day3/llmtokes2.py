@@ -15,11 +15,11 @@ client = Groq(api_key=apikey)
 
 model = "openai/gpt-oss-120b"
 role = "user"
-prompt = "i am manan"
+prompt = "how to call llm"
 
 message = {
     "role": role,
-    "content": prompt
+    "content": "how to call llm"
 }
 
 messages = [message]

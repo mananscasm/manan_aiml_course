@@ -15,7 +15,7 @@ client = Groq(api_key=apikey)
 
 model = "openai/gpt-oss-120b"
 role = "user"
-prompt = "What context do you have of this chat"
+prompt = "how to call llm"
 
 message = {
     "role": role,
