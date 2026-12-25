@@ -1,4 +1,3 @@
 {
-    "python.terminal.useEnvFile": true,
-    "gitdoc.enabled": false
+    "python.terminal.useEnvFile": true
 }
